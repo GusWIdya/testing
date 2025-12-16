@@ -1,0 +1,19 @@
+.div1{
+    background-color: aqua; 
+    text-align: center;
+    display: inline-block ; 
+    padding: 2px 6px  ;
+    padding: 1px;
+    margin-bottom: 10px;
+}
+.center{
+    text-align: center;
+}
+.div2{
+    display: flex;
+    justify-content: center;
+}
+.div3{
+    background-color:slategrey;
+    text-align: center;
+}
